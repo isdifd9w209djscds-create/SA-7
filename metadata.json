@@ -1,0 +1,5 @@
+{
+  "name": "Copy of SA-7 Advanced Programming Platform",
+  "description": "A web-based integrated development environment (IDE) that allows users to write and preview HTML, CSS, and JavaScript code in real-time. It features a multi-editor layout, live web preview, a console for outputs, and a project file manager, all presented in a modern, right-to-left interface.",
+  "requestFramePermissions": []
+}
